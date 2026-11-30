@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Placeholder: a candlelit room out of focus. Replace with your own photo (public/images/hero.jpg)
+       and set theme.heroImage in spec/business.json. -->
+  <defs>
+    <radialGradient id="room" cx="50%" cy="35%" r="80%">
+      <stop offset="0" stop-color="#4a2530"/>
+      <stop offset="0.55" stop-color="#26141b"/>
+      <stop offset="1" stop-color="#140b0f"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="softer" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#room)"/>
+  <g filter="url(#softer)" opacity="0.9">
+    <circle cx="300" cy="260" r="220" fill="#b4532a"/>
+    <circle cx="1300" cy="200" r="260" fill="#7a2e4a"/>
+    <circle cx="900" cy="820" r="300" fill="#8a3b1f"/>
+  </g>
+  <g filter="url(#soft)">
+    <circle cx="210" cy="180" r="46" fill="#ffc27a" opacity="0.85"/>
+    <circle cx="420" cy="330" r="30" fill="#ffd9a3" opacity="0.7"/>
+    <circle cx="760" cy="150" r="38" fill="#ffb36b" opacity="0.6"/>
+    <circle cx="1080" cy="300" r="54" fill="#ffcf91" opacity="0.75"/>
+    <circle cx="1390" cy="140" r="34" fill="#ffe2b8" opacity="0.65"/>
+    <circle cx="1480" cy="520" r="44" fill="#ffb36b" opacity="0.55"/>
+    <circle cx="140" cy="640" r="40" fill="#ffc98a" opacity="0.5"/>
+    <circle cx="620" cy="560" r="26" fill="#ffe2b8" opacity="0.55"/>
+    <circle cx="1220" cy="760" r="36" fill="#ffc27a" opacity="0.5"/>
+    <circle cx="420" cy="880" r="50" fill="#ff9e5e" opacity="0.45"/>
+  </g>
+</svg>
