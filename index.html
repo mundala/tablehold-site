@@ -14,6 +14,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="images/tablehold-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #170e12; --bg-2: #1f1418;
@@ -239,7 +240,47 @@
     section.light .card { background: rgb(255 255 255 / .45); }
     section.light + section { border-top: 0; }
     section.light, section:has(+ section.light) { border-top-color: transparent; }
-  </style>
+  
+    /* Anti-slop pass 2026-12-01: flat colour, hairlines, no glows, no glass */
+    html body { --serif: 'Fraunces', 'Iowan Old Style', Georgia, serif; --sans: 'Geist', system-ui, sans-serif;
+      --bg: #15110e; --bg-2: #15110e; --panel: transparent; --panel-strong: transparent;
+      --line: rgb(255 236 210 / .16); --accent: #e9a45e; --accent-2: #e9a45e; background: var(--bg); }
+    body::after { display: none; }
+    .hero::before, .hero::after { display: none; }
+    .hero { padding: 72px 0 88px; }
+    h1 { font-weight: 400; letter-spacing: -.04em; }
+    h2, h3 { font-weight: 400; }
+    .site-header { top: 0; left: 0; right: 0; width: 100%; margin: 0; border-radius: 0; border: 0; border-bottom: 1px solid var(--line);
+      background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+    .button { border-radius: 4px; box-shadow: none; }
+    .button:hover { transform: none; background: rgb(255 244 230 / .08); }
+    .button.primary, .step::before { background: var(--accent); box-shadow: none; }
+    .button.primary:hover { background: #f1b472; box-shadow: none; }
+    .button:active { transform: translateY(1px); }
+    .browser, .phone { box-shadow: none; border-radius: 6px; }
+    .phone { border-radius: 18px; }
+    .phone img { border-radius: 12px; }
+    .card, .plan, .lesson { background: none; border: 0; border-top: 1px solid var(--line-strong); border-radius: 0; padding: 24px 0; }
+    .grid-3 { gap: 0 40px; }
+    .compare { gap: 40px; }
+    .compare .us { border-top: 2px solid var(--accent); box-shadow: none; }
+    .tag, .plan.featured .badge { border-radius: 2px; }
+    .plan.featured { background: none; box-shadow: none; border-top: 2px solid var(--accent); }
+    .plan.featured .badge { position: static; display: inline-block; margin-bottom: 10px; }
+    .icon { background: none; border: 0; width: auto; height: auto; justify-content: start; margin-bottom: 12px; }
+    .lessons { gap: 0; }
+    .lesson { padding: 22px 0; }
+    section.light .card, section.light .plan, section.light .lesson { background: none; border-top-color: rgb(40 25 15 / .25); }
+    .cta { border-radius: 0; border: 0; background: var(--accent); color: var(--accent-text); text-align: left; padding: 72px clamp(24px, 6vw, 72px); }
+    .cta h2, .cta p { color: var(--accent-text); }
+    .cta p { margin-left: 0; }
+    .cta .actions { justify-content: flex-start; }
+    .cta .button.primary { background: var(--accent-text); color: var(--accent); }
+    .cta .button:not(.primary) { color: var(--accent-text); border-color: rgb(36 20 12 / .45); }
+    .cta .button:not(.primary):hover { background: rgb(36 20 12 / .1); }
+    section .eyebrow::before { content: none; }
+    summary::after { border-radius: 4px; }
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
